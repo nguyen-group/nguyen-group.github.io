@@ -177,11 +177,13 @@ document.addEventListener('DOMContentLoaded', function () {
 ### Papers in Peer-Reviewed Journal
 (*: corresponding author; †: equal contribution)
 ### Preprints
-93. Q. T. T. Binh, T. N. Q. Trang, T. B. Phan, V. T. H. Thu\* and **N. T. Hung**\*, [Rapid and reliable identification of residual drugs using hybrid machine learning-assisted Raman spectroscopy](http://dx.doi.org/10.2139/ssrn.7499353), ***ssrn:7499353*** submitted.
+95. **N. T. Hung**\*, N. T. G. Bao, R. Liu, Y. Zhang, J. Huang, H. Guo, V. T. H. Thu, T. Yang\* and R. Saito\*, [Point defects in two-dimensional materials: From fundamental coupling to functional properties](https://arxiv.org/abs/2611.40026), ***arXiv:2611.40026*** submitted. (Invited review)
+94. Q. T. T. Binh, N. T. G. Bao, V. T. H. Thu\*, M. Li and **N. T. Hung**\*, [Attribute-enriched crystal graph learning for optical-spectrum prediction and photovoltaic materials discovery](https://arxiv.org/abs/2611.40041), ***arXiv:2611.40041*** submitted.
+93. Q. T. T. Binh, T. N. Q. Trang, T. B. Phan, V. T. H. Thu\* and **N. T. Hung**\*, [Rapid and reliable identification of residual drugs using hybrid machine learning-assisted Raman spectroscopy](https://arxiv.org/abs/2610.02224), ***arXiv:2610.02224*** submitted.
 92. N. T. G. Bao, T. B. Phan, V. T. H. Thu\* and **N. T. Hung**\*, [Anharmonic phonon renormalization and defect tolerance of the thermoelectric power factor in monolayer SnSe](https://arxiv.org/abs/2609.20019), ***arXiv:2609.20019*** submitted.
 91. H. Gao, D. Zhou, **N. T. Hung**, C. Wang, Z. Wang, R. Lu, Y. C. Lin, J. Cao, M. Geiwitz, G. Natale, K. S Burch, X. Qian, R. Saito, M. Terrone and X. Ling\*, [Suppression of metallic transport in nitrogen-rich two-dimensional transition metal nitrides](https://arxiv.org/abs/2603.24873), ***arXiv:2603.24873*** submitted.
 {: reversed="reversed"}
-{:start="93"}
+{:start="95"}
 ### 2026
 90. R. Liu†, Y. Zhang†, H. Guo\*, J. Huang\*, **N. T. Hung**, J. He, Z. Wang, Z. Zhang, R. Saito and T. Yang\*, [First-principles calculation of defect-induced Raman spectra in 2D materials: Monolayer graphene and MoSe<sub>2</sub>](https://doi.org/10.1103/fh3w-p5zf), ***Phys. Rev. B*** accepted (2026).
 89. R. Rao\*, P. Bhattacharya, T. T. Mai, M. A. Altvater, T. Matos, C. E. Stevens, S. A. Ekahana, M. N. A. Taj, A. Tiwari, **N. T. Hung**, A. N. Giordano, T. Gustafson, M. Zebarjadi, J. Katoch, J. R. Hendrickson, N. R. Glavin and M. A. Susner, [Structural control of defect-bound exciton emission in α-In<sub>2</sub>Se<sub>3</sub>](https://doi.org/10.1002/adom.71820), ***Adv. Opt. Mater.*** 14, e71820-1-11 (2026).
