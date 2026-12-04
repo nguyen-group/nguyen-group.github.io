@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function () {
         { year: 2023, papers: 9, citations: 265 },
         { year: 2024, papers: 11, citations: 295 },
         { year: 2025, papers: 18, citations: 468 },
-        { year: 2026, papers: 16, citations: 600 },
+        { year: 2026, papers: 18, citations: 600 },
         { year: 2027, papers: 0, citations: 33 }
     ];
 
@@ -184,7 +184,7 @@ document.addEventListener('DOMContentLoaded', function () {
 {: reversed="reversed"}
 {:start="95"}
 ### 2026
-90. R. Liu†, Y. Zhang†, H. Guo\*, J. Huang\*, **N. T. Hung**, J. He, Z. Wang, Z. Zhang, R. Saito and T. Yang\*, [First-principles calculation of defect-induced Raman spectra in 2D materials: Monolayer graphene and MoSe<sub>2</sub>](https://doi.org/10.1103/fh3w-p5zf), ***Phys. Rev. B*** accepted (2026).
+90. R. Liu†, Y. Zhang†, H. Guo\*, J. Huang\*, **N. T. Hung**, J. He, Z. Wang, Z. Zhang, R. Saito and T. Yang\*, [First-principles calculation of defect-induced Raman spectra in 2D materials: Monolayer graphene and MoSe<sub>2</sub>](https://doi.org/10.1103/fh3w-p5zf), ***Phys. Rev. B*** 114, 345403-1-11 (2026).
 89. R. Rao\*, P. Bhattacharya, T. T. Mai, M. A. Altvater, T. Matos, C. E. Stevens, S. A. Ekahana, M. N. A. Taj, A. Tiwari, **N. T. Hung**, A. N. Giordano, T. Gustafson, M. Zebarjadi, J. Katoch, J. R. Hendrickson, N. R. Glavin and M. A. Susner, [Structural control of defect-bound exciton emission in α-In<sub>2</sub>Se<sub>3</sub>](https://doi.org/10.1002/adom.71820), ***Adv. Opt. Mater.*** 14, e71820-1-11 (2026).
 88. N. T. G. Bao, T. N. Q. Trang, T. B. Phan, N. Thoai, V. T. H. Thu\* and **N. T. Hung**\*, [Point defect tolerance of carrier mobility in Janus MoSSe monolayer](https://doi.org/10.1103/tn2t-dws6), ***Phys. Rev. Appl.*** 26, 054068-1-13 (2026).
 87. T. A. Nguyen†, X. T. D. Nguyen†, L. V. Phong, H. T. S. Lam, N. T. Hoang, T. N. L. Giang, N. T. G. Bao, V. T. H. Thu, **N. T. Hung**, L. N. H. Tien, D. Lee and K. Q. Vo\*, [A distinct heterostructure of silver anchored porous rice-shaped TiO<sub>2</sub> for broad-light spectrum photocatalytic degradation of rhodamine B dye and ciprofloxacin](https://doi.org/10.1016/j.solidstatesciences.2026.108504), ***Solid State Sci.*** 182, 108504-1-16 (2026).
